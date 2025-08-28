@@ -1,0 +1,1 @@
+{"reg_lambda": 5.113003, "num_leaves": 76, "n_estimators": 579, "min_child_weight": 41, "max_depth": 18, "learning_rate": 0.022403, "feature_fraction": 0.664076, "bagging_freq": 1, "bagging_fraction": 0.768054}

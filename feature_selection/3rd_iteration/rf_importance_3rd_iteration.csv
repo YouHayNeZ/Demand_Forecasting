@@ -1,0 +1,159 @@
+,feature,importance
+0,demand_lag_1,0.0969842486045621
+1,demand_lag_2,0.06208882802374969
+2,demand_lag_3,0.054923925662601965
+3,demand__abs_energy,0.033972544506953556
+4,demand_lag_4,0.03388466609853234
+5,demand__root_mean_square,0.028066460078077952
+6,demand__mean,0.027998665888829606
+7,demand__quantile__q_0.8,0.025772844337093717
+8,demand__sum_values,0.025742249450077387
+9,demand__quantile__q_0.6,0.02564739942854433
+10,"demand__fft_coefficient__attr_""abs""__coeff_0",0.024227725200790876
+11,demand__quantile__q_0.7,0.02320235083157895
+12,demand__quantile__q_0.9,0.020925975517778913
+13,demand__absolute_maximum,0.019982879328398043
+14,demand__median,0.01935360871514799
+15,demand_lag_5,0.017972073203650876
+16,demand_lag_6,0.016511319218178177
+17,demand__maximum,0.01643260187477393
+18,demand__quantile__q_0.4,0.015964085988304066
+19,"demand__cwt_coefficients__coeff_1__w_10__widths_(2, 5, 10, 20)",0.015897144127031016
+20,"demand__cwt_coefficients__coeff_3__w_10__widths_(2, 5, 10, 20)",0.015560569545330524
+21,"demand__cwt_coefficients__coeff_1__w_20__widths_(2, 5, 10, 20)",0.013887514760335519
+22,"demand__cwt_coefficients__coeff_4__w_10__widths_(2, 5, 10, 20)",0.013729721415848186
+23,"demand__cwt_coefficients__coeff_4__w_20__widths_(2, 5, 10, 20)",0.01329774445809168
+24,demand__quantile__q_0.3,0.013137577759900225
+25,demand__c3__lag_2,0.012183497995692159
+26,demand__quantile__q_0.2,0.01208234593612584
+27,"demand__cwt_coefficients__coeff_3__w_20__widths_(2, 5, 10, 20)",0.011932192743608329
+28,"demand__cwt_coefficients__coeff_1__w_5__widths_(2, 5, 10, 20)",0.011553313641953281
+29,"demand__cwt_coefficients__coeff_4__w_5__widths_(2, 5, 10, 20)",0.011501634426874068
+30,demand__quantile__q_0.1,0.010901022587028731
+31,"demand__cwt_coefficients__coeff_5__w_10__widths_(2, 5, 10, 20)",0.010409727303399901
+32,"demand__cwt_coefficients__coeff_5__w_5__widths_(2, 5, 10, 20)",0.008511961022670746
+33,m3_order_backlog,0.008262602862940262
+34,demand_up,0.008228050978427907
+35,"demand__cwt_coefficients__coeff_2__w_20__widths_(2, 5, 10, 20)",0.008214912630474688
+36,"demand__cwt_coefficients__coeff_5__w_20__widths_(2, 5, 10, 20)",0.00802489542485506
+37,m4_order_backlog,0.007713879635030091
+38,demand_cluster_cluster_4,0.0073792194526426415
+39,"demand__cwt_coefficients__coeff_4__w_2__widths_(2, 5, 10, 20)",0.006974091038110066
+40,demand__c3__lag_1,0.0065942966630613735
+41,demand__minimum,0.0064672804422401245
+42,demand_lag_7,0.006072312306956654
+43,"demand__agg_linear_trend__attr_""intercept""__chunk_len_5__f_agg_""max""",0.005728070336614615
+44,"demand__cwt_coefficients__coeff_2__w_5__widths_(2, 5, 10, 20)",0.00558437783827143
+45,m2_order_backlog,0.005432911505203887
+46,"demand__cwt_coefficients__coeff_0__w_20__widths_(2, 5, 10, 20)",0.004752356405301298
+47,m7_order_backlog,0.004709928757028117
+48,"demand__cwt_coefficients__coeff_1__w_2__widths_(2, 5, 10, 20)",0.004499274869814246
+49,asp_min,0.003534857744120841
+50,"demand__linear_trend__attr_""intercept""",0.003448218486093057
+51,"demand__agg_linear_trend__attr_""intercept""__chunk_len_5__f_agg_""min""",0.0032511796286622155
+52,asp_qty_weighted,0.0030078844821265394
+53,demand__cid_ce__normalize_False,0.002897973261850755
+54,m9_order_backlog,0.002863414208160764
+55,"demand__change_quantiles__f_agg_""var""__isabs_False__qh_1.0__ql_0.0",0.0027881679246048396
+56,total_customer_count_avg,0.0026960300997007666
+57,"demand__change_quantiles__f_agg_""mean""__isabs_False__qh_1.0__ql_0.4",0.002300175005582348
+58,demand_lb,0.00220460332313668
+59,"demand__change_quantiles__f_agg_""var""__isabs_True__qh_1.0__ql_0.0",0.002182059415300437
+60,m10_order_backlog,0.0021351398804053275
+61,"demand__cwt_coefficients__coeff_0__w_2__widths_(2, 5, 10, 20)",0.0019986455664127573
+62,demand__standard_deviation,0.0019195894999196746
+63,disti_customer_count_avg,0.0018886053418054778
+64,demand_cluster_cluster_3,0.001871431117550072
+65,inventories_computers_and_electronic_products_yoy_lag_7,0.001780755375200749
+66,demand__absolute_sum_of_changes,0.001779963338399344
+67,m11_order_backlog,0.0017266532439871645
+68,"demand__change_quantiles__f_agg_""mean""__isabs_True__qh_1.0__ql_0.0",0.0017112251949536002
+69,inventories_computers_and_electronic_products_yoy_lag_5,0.0016962315543994618
+70,m12_order_backlog,0.0015908177161864465
+71,demand__variance,0.0015425864124379656
+72,m13_order_backlog,0.0015412637412347376
+73,planning_method_latest_Special,0.0014664116575163234
+74,demand_cluster_cluster_1,0.0014599861689873644
+75,inventories_computers_and_electronic_products_yoy_lag_6,0.0014444979027702057
+76,"demand__fft_aggregated__aggtype_""centroid""",0.0013985222914008654
+77,"demand__agg_linear_trend__attr_""intercept""__chunk_len_5__f_agg_""var""",0.0013817888096147115
+78,inventories_computers_and_electronic_products_yoy_lag_9,0.001287436694400464
+79,"demand__agg_linear_trend__attr_""slope""__chunk_len_5__f_agg_""var""",0.001277802947009886
+80,G20_business_confidence_lag_5,0.0012744001415206068
+81,DEU_business_confidence_lag_11,0.0012735614374958482
+82,G20_business_confidence_lag_4,0.001252045830110691
+83,inventories_consumer_durable_goods_yoy,0.0012505752506977465
+84,DEU_business_confidence_lag_12,0.0012229563641424498
+85,G20_business_confidence_lag_6,0.0012148970090800567
+86,micro_ref_market_rev_yoy_lag_4,0.0012116472453407169
+87,demand_lag_9,0.0011905821124777165
+88,"demand__change_quantiles__f_agg_""var""__isabs_False__qh_0.8__ql_0.0",0.0011878299595092985
+89,G20_business_confidence_lag_9,0.0011766709922777815
+90,demand__time_reversal_asymmetry_statistic__lag_1,0.0011656972462095307
+91,"demand__change_quantiles__f_agg_""mean""__isabs_True__qh_0.8__ql_0.0",0.001164943862143868
+92,USA_business_confidence_lag_12,0.0011585735667771948
+93,DEU_business_confidence_lag_5,0.001157867077451101
+94,USA_business_confidence_lag_7,0.0011120685427803236
+95,m14_order_backlog,0.0011007186556187584
+96,demand__mean_change,0.0010933917244187606
+97,G20_business_confidence_lag_8,0.0010881625704601148
+98,"demand__change_quantiles__f_agg_""mean""__isabs_False__qh_0.8__ql_0.2",0.001072888752271747
+99,direct_demand_perc_avg,0.0010448388810283635
+100,"demand__change_quantiles__f_agg_""mean""__isabs_False__qh_0.6__ql_0.0",0.0010419573093385834
+101,USA_business_confidence_lag_8,0.0010126740550611898
+102,macro_ref_market_rev_yoy_lag_5,0.001011844481351498
+103,inventories_computers_and_electronic_products_yoy_lag_8,0.0010070748613484114
+104,macro_ref_market_rev_yoy_lag_7,0.000993198909011156
+105,"demand__change_quantiles__f_agg_""var""__isabs_True__qh_0.8__ql_0.0",0.0009919831111924941
+106,inventories_computers_and_electronic_products_yoy_lag_4,0.0009886175471960738
+107,disti_demand_perc_avg,0.0009764740820970957
+108,inventories_computers_and_electronic_products_yoy_lag_10,0.0009486194308244866
+109,"demand__change_quantiles__f_agg_""mean""__isabs_False__qh_1.0__ql_0.2",0.0009100745173929148
+110,DEU_business_confidence_lag_8,0.0009071544563994563
+111,"demand__fft_coefficient__attr_""real""__coeff_1",0.0009031619110195244
+112,G20_business_confidence_lag_11,0.0008756868337461097
+113,"demand__change_quantiles__f_agg_""mean""__isabs_False__qh_0.4__ql_0.0",0.0008657870684123041
+114,global_manufacturing_yoy,0.0008646567203949603
+115,macro_ref_market_rev_yoy_lag_11,0.0008631498048762049
+116,semi_stock_yoy,0.0008499951451209429
+117,micro_ref_market_rev_yoy_lag_9,0.0008448997749494195
+118,macro_ref_market_rev_yoy_lag_10,0.000840878476485928
+119,china_manufacturing_yoy_lag_3,0.0008378160666297475
+120,micro_ref_market_rev_yoy_lag_8,0.0008308261424536876
+121,micro_ref_market_units_yoy,0.0008297618013501155
+122,"demand__change_quantiles__f_agg_""var""__isabs_True__qh_1.0__ql_0.2",0.0008268339231292455
+123,china_manufacturing_yoy_lag_4,0.0008047087721698506
+124,index_value_QAUTO_lag_12,0.0007866758781634609
+125,micro_ref_market_rev_yoy_lag_10,0.0007859556659870451
+126,"demand__fft_coefficient__attr_""imag""__coeff_1",0.0007839094029598832
+127,macro_ref_market_units_yoy_lag_10,0.0007627789900247789
+128,index_value_QAUTO_lag_2,0.0007455648296170362
+129,G20_business_confidence_lag_12,0.0007356850843141065
+130,inventories_computers_and_electronic_products_yoy_lag_3,0.0007316976461398379
+131,micro_ref_market_units_yoy_lag_1,0.000711668373379633
+132,USA_business_confidence_lag_5,0.0007082615160870707
+133,china_manufacturing_yoy_lag_1,0.0007040282375824255
+134,inventories_consumer_durable_goods_yoy_lag_2,0.0006988243112580878
+135,micro_ref_market_rev_yoy_lag_11,0.0006910848443584788
+136,china_manufacturing_yoy_lag_5,0.0006906531746957573
+137,micro_ref_market_rev_yoy_lag_7,0.0006859471945873648
+138,"demand__change_quantiles__f_agg_""var""__isabs_False__qh_1.0__ql_0.2",0.0006790827492615968
+139,DEU_business_confidence_lag_7,0.0006682862988872525
+140,us_manufacturing_yoy,0.000659860881746744
+141,direct_customer_count_avg,0.000656693021975423
+142,"demand__change_quantiles__f_agg_""mean""__isabs_True__qh_1.0__ql_0.6",0.000647777812286153
+143,"demand__change_quantiles__f_agg_""var""__isabs_False__qh_0.6__ql_0.0",0.0006377877509340786
+144,"demand__change_quantiles__f_agg_""mean""__isabs_True__qh_1.0__ql_0.4",0.0006339316087544475
+145,"demand__change_quantiles__f_agg_""var""__isabs_True__qh_0.8__ql_0.2",0.0006322364422151713
+146,semi_equipment_invest_yoy_lag_1,0.0006311798551667986
+147,macro_ref_market_rev_yoy_lag_12,0.0006234216440552941
+148,chinese_GDP_growth_rate,0.0006154691237002409
+149,demand__cid_ce__normalize_True,0.0006082827810228068
+150,semi_equipment_invest_yoy,0.0005853920355440488
+151,"demand__change_quantiles__f_agg_""mean""__isabs_True__qh_0.8__ql_0.2",0.0005608737786413919
+152,"demand__change_quantiles__f_agg_""mean""__isabs_True__qh_0.4__ql_0.0",0.0005340740192981107
+153,"demand__linear_trend__attr_""pvalue""",0.000518939438316541
+154,"demand__agg_autocorrelation__f_agg_""median""__maxlag_40",0.000488355925615838
+155,"demand__change_quantiles__f_agg_""mean""__isabs_False__qh_0.2__ql_0.0",0.0004696650627718195
+156,"demand__change_quantiles__f_agg_""mean""__isabs_True__qh_0.2__ql_0.0",0.000402965738459471
+157,"demand__change_quantiles__f_agg_""mean""__isabs_True__qh_0.6__ql_0.4",0.0003280375960088632

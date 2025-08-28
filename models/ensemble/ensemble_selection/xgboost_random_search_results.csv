@@ -1,0 +1,2 @@
+,param_colsample_bylevel,param_colsample_bytree,param_gamma,param_learning_rate,param_max_depth,param_min_child_weight,param_n_estimators,param_reg_alpha,param_reg_lambda,param_scale_pos_weight,param_subsample,mean_test_score,std_test_score,rank_test_score
+0,0.6515332702237981,0.800291598493568,1.1638873124479046,0.03897374048216488,13,47,796,0.07456442062826643,1.2142490550497214,15.816985360352355,0.6551353995323703,16.31456716936623,1.5016616452044453,1

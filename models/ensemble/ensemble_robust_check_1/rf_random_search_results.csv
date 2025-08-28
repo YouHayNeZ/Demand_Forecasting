@@ -1,0 +1,2 @@
+,param_n_estimators,param_max_features,param_max_depth,param_min_samples_split,param_min_samples_leaf,param_bootstrap,mean_test_score,std_test_score,rank_test_score
+0,308,sqrt,23,3,7,True,18.615292348311648,2.2261966782852083,1

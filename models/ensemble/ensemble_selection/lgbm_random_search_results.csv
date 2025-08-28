@@ -1,0 +1,2 @@
+,param_reg_lambda,param_num_leaves,param_n_estimators,param_min_child_weight,param_max_depth,param_learning_rate,param_feature_fraction,param_bagging_freq,param_bagging_fraction,mean_test_score,std_test_score,rank_test_score
+0,5.113003,76,579,41,18,0.022403,0.664076,1,0.768054,16.178563165265377,1.4953958269271515,1
